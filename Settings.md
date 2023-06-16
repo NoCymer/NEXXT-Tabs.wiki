@@ -2,8 +2,8 @@ This page explains how to use settings and how to create new ones
 
 ## Inner Workings
 
-The SettingManager singleton class contains every setting instantiated in an object
-A setting have a type which corresponds to the type of the value that it stores, 
+The SettingManager singleton class contains every setting instantiated as an object.
+Each setting has a generic type which corresponds to the type of the value that it holds, 
 each setting is linked to the browser's web storage and will load the value
 stored in the browser's local storage if it exists or fallback to the specified default value.
 
