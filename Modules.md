@@ -142,8 +142,8 @@ be defined as follows :
 > **status-setting** : Contains a key and a default **boolean** value
 > corresponding to the setting that will manage the module's activation state
 
-> **settings** : Contains multiple settings that will be automatically loaded by
-> the module manager in the module
+> **settings** : Contains multiple settings that will be automatically loaded in the module 
+> by the module manager 
 
 All keys in the module.son file are mandatory, though the setting key must be 
 present, its value can be leaved empty.
