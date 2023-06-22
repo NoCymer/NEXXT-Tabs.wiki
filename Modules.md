@@ -69,7 +69,17 @@ dummyModule.settingsSectionElement =
             /**
              * Elements here are the custom settings page that will be 
              * displayed in the module's section inside of the module's
-             * tab in the settings pannel
+             * tab in the settings panel
+             */
+        }
+    </>;
+// Optional
+dummyModule.appearanceSectionElement = 
+    <>
+        {
+            /**
+             * Elements here are the modules' appearance settings page that will be 
+             * displayed in the module's section inside the appearance tab in the settings panel
              */
         }
     </>;
